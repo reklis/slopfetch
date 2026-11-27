@@ -57,3 +57,7 @@ See [DISCOVERY.md](DISCOVERY.md) for the CLI and API inventory.
 ```sh
 python3 -m unittest discover -s tests
 ```
+
+## License
+
+Slopfetch is licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`).
