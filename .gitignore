@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+
+# Local environment files may contain provider keys.
+.env
+.env.*
+!.env.example
